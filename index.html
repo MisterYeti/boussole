@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Boussole</title>
+    <meta name="description" content="Petits repères du quotidien." />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#1e1e2e" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Boussole" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/sw-register.js" defer></script>
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="brand"><span class="brand-mark" aria-hidden="true">🧭</span>Boussole</h1>
+    </header>
+
+    <main id="view" class="view" tabindex="-1"></main>
+
+    <nav class="tabbar" aria-label="Navigation">
+      <button type="button" data-tab="today"><span aria-hidden="true">☀️</span>Aujourd’hui</button>
+      <button type="button" data-tab="situations"><span aria-hidden="true">🧩</span>Situations</button>
+      <button type="button" data-tab="messages"><span aria-hidden="true">💬</span>Messages</button>
+      <button type="button" data-tab="journal"><span aria-hidden="true">🌙</span>Bilan</button>
+    </nav>
+
+    <div class="install-hint" id="installHint" role="status" hidden>
+      <span id="installText"></span>
+      <button type="button" class="install-close" id="installClose" aria-label="Fermer">✕</button>
+    </div>
+    <div class="toast" id="toast" role="status" hidden></div>
+  </body>
+</html>

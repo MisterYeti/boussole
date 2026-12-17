@@ -1,0 +1,11 @@
+{
+  "name": "boussole",
+  "private": true,
+  "type": "module",
+  "description": "Boussole — petit coach perso, PWA sans build ni dépendance.",
+  "scripts": {
+    "test": "node --test tests/",
+    "icons": "node scripts/build-icons.mjs",
+    "serve": "python3 -m http.server 8081"
+  }
+}
